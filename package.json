@@ -1,0 +1,26 @@
+{
+  "name": "ho-so-chat-luong",
+  "version": "1.0.0",
+  "description": "Web app l\u1eadp h\u1ed3 s\u01a1 qu\u1ea3n l\u00fd ch\u1ea5t l\u01b0\u1ee3ng c\u00f4ng tr\u00ecnh x\u00e2y d\u1ef1ng: bi\u00ean b\u1ea3n nghi\u1ec7m thu, nh\u1eadt k\u00fd, in h\u00e0ng lo\u1ea1t",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.3.0"
+  }
+}
